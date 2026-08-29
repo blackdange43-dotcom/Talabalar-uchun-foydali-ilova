@@ -1,0 +1,7 @@
+{
+  "name": "Talaba Hamrohi",
+  "description": "Talabalar uchun aqlli dars jadvali, 1 soat oldin dars bildirishnomasi, xarid cheklarini AI bilan monitoring qilish, talaba byudjeti, GPA kalkulyatori va AI Repetitor yordamchisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
